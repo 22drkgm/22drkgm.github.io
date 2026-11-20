@@ -82,9 +82,9 @@ window.JOURNEY = {
         { date: "Feb 2026", type: "workshop",
           title: "Air Quality Monitoring and Data Analysis (AQMDA)",
           detail: "International Workshop · IIT (ISM) Dhanbad" },
-        { date: "Mar 2026", type: "international", highlight: true,
-          title: "iCACGP–IGAC 2026 — Oral Presentation Accepted",
-          detail: "Heraklion, Crete, Greece · 6–11 September 2026" },
+        { date: "Sep 2026", type: "international", highlight: true,
+          title: "iCACGP–IGAC 2026 — Oral Presentation",
+          detail: "Presented research on nitrate limitation, air mass origins, aerosol pH and ALWC · Heraklion, Crete, Greece · 6–11 September 2026" },
         { date: "2026", type: "international",
           title: "12th International Aerosol Conference (IAC 2026), Xi'an, China",
           detail: "Oral presentation accepted" },
@@ -93,7 +93,10 @@ window.JOURNEY = {
           detail: "National aerosol conference" },
         { date: "Oct 2026", type: "conference",
           title: "International Conference on Emerging Environmental Challenges Jeopardizing Public Health: Policy Interventions for Resilient Societies",
-          detail: "28–30 October 2026" }
+          detail: "28–30 October 2026" },
+        { date: "Oct 2026", type: "conference", highlight: true,
+          title: "IASTA 2026 — Best Lightning Talk Award",
+          detail: "Non-volatile cation control of aerosol pH and liquid water content · IIT Kharagpur Research Park, Kolkata · 27–30 October 2026" }
       ]
     }
   ]
