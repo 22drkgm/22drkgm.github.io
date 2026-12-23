@@ -74,7 +74,7 @@ window.JOURNEY = {
       ]
     },
     {
-      label: "Winter Semester 2025–26",
+      label: "Jan 2026 – Oct 2026",
       items: [
         { date: "Jan 2026", type: "workshop",
           title: "Fundamentals of Aerosol Science (FAS)",
@@ -87,10 +87,7 @@ window.JOURNEY = {
           detail: "Presented research on nitrate limitation, air mass origins, aerosol pH and ALWC · Heraklion, Crete, Greece · 6–11 September 2026" },
         { date: "2026", type: "international",
           title: "12th International Aerosol Conference (IAC 2026), Xi'an, China",
-          detail: "Oral presentation accepted" },
-        { date: "2026", type: "conference",
-          title: "IASTA 2026",
-          detail: "National aerosol conference" },
+          detail: "Oral presentation accepted; abstract published, not presented" },
         { date: "Oct 2026", type: "conference",
           title: "International Conference on Emerging Environmental Challenges Jeopardizing Public Health: Policy Interventions for Resilient Societies",
           detail: "28–30 October 2026" },
