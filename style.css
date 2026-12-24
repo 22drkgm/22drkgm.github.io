@@ -868,3 +868,8 @@ address { font-style: normal; }
 .logos li { display: flex; align-items: center; justify-content: center; height: 84px; padding: 10px 14px; border: 1px solid #dcdcd8; background: #fff; }
 .logos img { max-height: 56px; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(1); opacity: .85; transition: filter .2s, opacity .2s; }
 .logos li:hover img { filter: none; opacity: 1; }
+
+/* personal email, revealed on click to keep it away from scrapers */
+.alt-mail { font-size: 0.9375rem; color: var(--ink-2); }
+.reveal-mail { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px dashed currentColor; padding: 0; cursor: pointer; }
+.reveal-mail:hover, .reveal-mail:focus-visible { color: var(--ink); }

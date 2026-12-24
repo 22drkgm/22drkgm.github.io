@@ -33,8 +33,7 @@
           <li><a href="#teaching"><span class="n">04</span>Teaching</a></li>
           <li><a href="#recognition"><span class="n">05</span>Recognition &amp; service</a></li>
           <li><a href="#education"><span class="n">06</span>Education</a></li>
-          <li><a href="#affiliations"><span class="n">07</span>Institutions</a></li>
-          <li><a href="#contact"><span class="n">08</span>Contact</a></li>
+          <li><a href="#contact"><span class="n">07</span>Contact</a></li>
         </ol>
       </nav>
       <p class="side-contact">
@@ -229,28 +228,6 @@
       </ul>
     </section>
 
-    <section id="affiliations" class="sec" aria-labelledby="h-aff">
-      <header class="sec-head"><h2 id="h-aff">Institutions</h2></header>
-      <p class="aff-note">Degrees, training and collaborations.</p>
-      <ul class="logos">
-<!--LOGOS-->
-        <li><img src="logos/AIIMS.png" alt="AIIMS" title="AIIMS" loading="lazy" decoding="async"></li>
-        <li><img src="logos/CSTEP.svg" alt="CSTEP" title="CSTEP" loading="lazy" decoding="async"></li>
-        <li><img src="logos/Central-University-of-South-Bihar.png" alt="Central University of South Bihar" title="Central University of South Bihar" loading="lazy" decoding="async"></li>
-        <li><img src="logos/Doon-University.png" alt="Doon University" title="Doon University" loading="lazy" decoding="async"></li>
-        <li><img src="logos/IASTA.png" alt="IASTA" title="IASTA" loading="lazy" decoding="async"></li>
-        <li><img src="logos/IIT-Delhi.png" alt="IIT Delhi" title="IIT Delhi" loading="lazy" decoding="async"></li>
-        <li><img src="logos/IIT-ISM-Dhanbad.png" alt="IIT ISM Dhanbad" title="IIT ISM Dhanbad" loading="lazy" decoding="async"></li>
-        <li><img src="logos/IITM-Pune.png" alt="IITM Pune" title="IITM Pune" loading="lazy" decoding="async"></li>
-        <li><img src="logos/Magadh-University.png" alt="Magadh University" title="Magadh University" loading="lazy" decoding="async"></li>
-        <li><img src="logos/NASA.png" alt="NASA" title="NASA" loading="lazy" decoding="async"></li>
-        <li><img src="logos/Sorbonne-University.svg" alt="Sorbonne University" title="Sorbonne University" loading="lazy" decoding="async"></li>
-        <li><img src="logos/The-Aerosol-Society.jpg" alt="The Aerosol Society" title="The Aerosol Society" loading="lazy" decoding="async"></li>
-        <li><img src="logos/University-of-Helsinki.svg" alt="University of Helsinki" title="University of Helsinki" loading="lazy" decoding="async"></li>
-        <!--/LOGOS-->
-      </ul>
-    </section>
-
     <section id="contact" class="sec" aria-labelledby="h-contact">
       <header class="sec-head"><h2 id="h-contact">Contact</h2></header>
       <div class="contact">
@@ -258,6 +235,7 @@
           <p class="contact-lead">Open to postdoctoral positions and international collaborations in atmospheric and aerosol chemistry.</p>
           <h3 class="sub-h">Email</h3>
           <p><a class="big-link" href="mailto:22dr0113@iitism.ac.in">22dr0113@iitism.ac.in</a></p>
+          <p class="alt-mail">Personal: <button type="button" class="reveal-mail" data-u="mkrgaurav" data-d="gmail.com">Show email address</button><noscript>mkrgaurav [at] gmail [dot] com</noscript></p>
           <h3 class="sub-h">Address</h3>
           <address>Aerosol Lab<br>Department of Environmental Science and Engineering<br>Indian Institute of Technology (ISM) Dhanbad<br>Dhanbad, Jharkhand, India</address>
         </div>
@@ -281,5 +259,14 @@
 
 <script src="journey.js"></script>
 <script src="main.js" defer></script>
+<script>
+document.querySelectorAll('.reveal-mail').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var m = b.dataset.u + '@' + b.dataset.d, a = document.createElement('a');
+    a.href = 'mailto:' + m; a.textContent = m;
+    b.replaceWith(a); a.focus();
+  });
+});
+</script>
 </body>
 </html>
